@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brin, salon de coiffure à Nailloux (site de démonstration)</title>
+<meta name="description" content="Brin, salon de coiffure femme, homme et enfant. Coupe, couleur, balayage. Réservation en ligne. Site de démonstration réalisé par Noviz.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#16221b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Brin (démonstration)","telephone":"+33500000000","address":{"@type":"PostalAddress","addressLocality":"Nailloux","postalCode":"31560","addressCountry":"FR"},"openingHours":["Tu-Th 09:00-12:00","Tu-Th 14:00-19:00","Fr 09:00-19:00","Sa 08:30-16:00"]}
+</script>
+</head>
+<body>
+<p class="demo">Site de démonstration Noviz : salon, prix, équipe et coordonnées fictifs.</p>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Brin, retour en haut">
+    <svg viewBox="0 0 34 34" aria-hidden="true"><path d="M6 30C10 18 12 8 17 4c3 6 1 14 4 18s6 6 7 8"/><path d="M11 30c2-6 4-11 7-14"/></svg>
+    <span>Brin</span>
+  </a>
+  <div class="nav-actions">
+    <a class="nav-tel" href="tel:+33500000000">05 00 00 00 00</a>
+    <a class="btn btn-accent nav-book" href="#reserver">Réserver</a>
+    <button class="btn btn-ghost menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-label">Menu</span>
+      <svg viewBox="0 0 18 12" aria-hidden="true"><path d="M0 1h18M0 6h18M0 11h18"/></svg>
+    </button>
+  </div>
+  <nav id="menu" class="menu" aria-label="Menu principal" hidden>
+    <ul>
+      <li><a href="#prestations">Prestations et tarifs</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#equipe">L’équipe</a></li>
+      <li><a href="#reserver">Réserver en ligne</a></li>
+      <li><a href="#infos">Horaires et accès</a></li>
+    </ul>
+    <div class="menu-pics">
+      <img src="images/balayage.jpg" alt="Balayage miel réalisé au salon" width="960" height="1280" loading="lazy">
+      <img src="images/homme.jpg" alt="Coupe homme et barbe" width="1280" height="960" loading="lazy">
+    </div>
+    <p class="menu-foot"><a href="tel:+33500000000">05 00 00 00 00</a><br>Du mardi au samedi</p>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-img" src="images/salon.jpg" alt="L'intérieur du salon Brin, en lumière du jour" width="1400" height="934" fetchpriority="high">
+    <div class="hero-shade"></div>
+    <div class="hero-body wrap">
+      <h1 id="hero-title">Le geste juste, au village.</h1>
+      <p class="lead">Coiffure à Nailloux : coupe, couleur et balayage sur mesure.</p>
+      <div class="actions">
+        <a class="btn btn-accent btn-l" href="#reserver">Réserver en ligne</a>
+        <a class="btn btn-ghost btn-l" href="#prestations">Voir les prestations</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Coupe</span><span class="hl">Balayage</span><span>Couleur végétale</span><span class="hl">Soin profond</span><span>Barbe</span><span class="hl">Chignon de mariée</span><span>Coupe enfant</span><span class="hl">Gloss</span>
+      <span>Coupe</span><span class="hl">Balayage</span><span>Couleur végétale</span><span class="hl">Soin profond</span><span>Barbe</span><span class="hl">Chignon de mariée</span><span>Coupe enfant</span><span class="hl">Gloss</span>
+    </div>
+  </div>
+
+  <section class="intro wrap" aria-labelledby="intro-title">
+    <div class="intro-text">
+      <h2 id="intro-title">Un salon de village, des gestes de grande ville.</h2>
+      <p>Chaque rendez-vous commence par un vrai diagnostic : votre nature de cheveux, votre rythme, ce que vous ne voulez plus faire le matin. Puis on coupe, on colore, on prend le temps.</p>
+    </div>
+    <figure class="intro-pic">
+      <img src="images/coupe.jpg" alt="Coupe aux ciseaux d'un carré mi-long" width="1000" height="750" loading="lazy">
+      <figcaption>Coupe aux ciseaux, sur cheveux secs ou mouillés</figcaption>
+    </figure>
+  </section>
+
+  <section id="prestations" class="light" aria-labelledby="prestations-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="prestations-title">Prestations et tarifs</h2>
+        <div class="tabs" role="tablist" aria-label="Public">
+          <button role="tab" id="t-femme" aria-controls="p-femme" aria-selected="true">Femme</button>
+          <button role="tab" id="t-homme" aria-controls="p-homme" aria-selected="false" tabindex="-1">Homme</button>
+          <button role="tab" id="t-enfant" aria-controls="p-enfant" aria-selected="false" tabindex="-1">Enfant</button>
+        </div>
+      </div>
+      <div class="prices-grid">
+        <div>
+          <div role="tabpanel" id="p-femme" aria-labelledby="t-femme" tabindex="0">
+            <ul class="prices">
+              <li><div><h3>Coupe et brushing</h3><p>Diagnostic, shampoing, coupe, mise en forme</p></div><span class="time">45 min</span><span class="price">dès 32 €</span></li>
+              <li><div><h3>Couleur</h3><p>Racines ou complète, option végétale</p></div><span class="time">1 h 15</span><span class="price">dès 48 €</span></li>
+              <li><div><h3>Balayage</h3><p>Éclaircissement à main levée, gloss inclus</p></div><span class="time">2 h</span><span class="price">dès 75 €</span></li>
+              <li><div><h3>Soin profond</h3><p>Masque nourrissant et massage</p></div><span class="time">30 min</span><span class="price">dès 18 €</span></li>
+              <li><div><h3>Chignon</h3><p>Événement ou mariage, essai possible</p></div><span class="time">1 h</span><span class="price">dès 45 €</span></li>
+            </ul>
+          </div>
+          <div role="tabpanel" id="p-homme" aria-labelledby="t-homme" tabindex="0" hidden>
+            <ul class="prices">
+              <li><div><h3>Coupe</h3><p>Shampoing, coupe, coiffage</p></div><span class="time">30 min</span><span class="price">dès 20 €</span></li>
+              <li><div><h3>Coupe et barbe</h3><p>Coupe et taille au rasoir</p></div><span class="time">45 min</span><span class="price">dès 28 €</span></li>
+              <li><div><h3>Taille de barbe</h3><p>Contours au rasoir, soin</p></div><span class="time">20 min</span><span class="price">dès 12 €</span></li>
+            </ul>
+          </div>
+          <div role="tabpanel" id="p-enfant" aria-labelledby="t-enfant" tabindex="0" hidden>
+            <ul class="prices">
+              <li><div><h3>Moins de 10 ans</h3><p>Coupe et coiffage</p></div><span class="time">20 min</span><span class="price">dès 14 €</span></li>
+              <li><div><h3>De 10 à 16 ans</h3><p>Coupe et coiffage</p></div><span class="time">30 min</span><span class="price">dès 18 €</span></li>
+            </ul>
+          </div>
+          <p class="note">Prix de départ pour cheveux courts, confirmé après le diagnostic, avant de commencer.</p>
+        </div>
+        <aside class="offer">
+          <img src="images/soin.jpg" alt="Soin profond au bac" width="1000" height="750" loading="lazy">
+          <div>
+            <p class="offer-title">Première visite : 10 % sur votre prestation.</p>
+            <p class="offer-sub">Offre de bienvenue d’exemple, valable une fois.</p>
+            <a href="#reserver">Réserver ma première visite</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="realisations" class="wrap" aria-labelledby="real-title">
+    <div class="head">
+      <h2 id="real-title">Avant, après.</h2>
+      <p>Faites glisser pour voir la transformation, de la pose des mèches au balayage terminé.</p>
+    </div>
+    <div class="ba" style="--pos: 50%">
+      <img src="images/balayage.jpg" alt="Après : balayage miel terminé" width="750" height="1000" loading="lazy">
+      <div class="ba-before"><img src="images/couleur.jpg" alt="Pendant : pose de la couleur en mèches" width="1000" height="750" loading="lazy"></div>
+      <div class="ba-line" aria-hidden="true"><span></span></div>
+      <span class="tag tag-l">Pendant</span><span class="tag tag-r">Après</span>
+      <label class="visually-hidden" for="ba-range">Comparer avant et après</label>
+      <input id="ba-range" class="ba-range" type="range" min="0" max="100" value="50">
+    </div>
+    <div class="gallery">
+      <img src="images/coupe.jpg" alt="Carré mi-long" width="1000" height="750" loading="lazy">
+      <img src="images/homme.jpg" alt="Coupe homme et barbe" width="1000" height="750" loading="lazy">
+      <img src="images/soin.jpg" alt="Soin au bac" width="1000" height="750" loading="lazy">
+      <a class="insta" href="#">Toutes nos réalisations<strong>Suivre Brin sur Instagram</strong></a>
+    </div>
+  </section>
+
+  <section id="equipe" class="deep" aria-labelledby="equipe-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="equipe-title">L’équipe</h2>
+        <p>Trois coiffeurs, chacun sa spécialité. Vous choisissez avec qui réserver.</p>
+      </div>
+      <ul class="team">
+        <li><img src="images/claire.jpg" alt="Portrait de Claire" width="675" height="900" loading="lazy"><div><h3>Claire</h3><p class="role">Fondatrice, couleur et balayage</p><p class="bio">Vingt ans de couleur, formée aux techniques à main levée.</p></div></li>
+        <li><img src="images/julien.jpg" alt="Portrait de Julien" width="675" height="900" loading="lazy"><div><h3>Julien</h3><p class="role">Coupes homme et barbe</p><p class="bio">Dégradés nets, barbe taillée au rasoir.</p></div></li>
+        <li><img src="images/ines.jpg" alt="Portrait d'Inès" width="675" height="900" loading="lazy"><div><h3>Inès</h3><p class="role">Coiffage et mariages</p><p class="bio">Chignons et essais de coiffure de mariée.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="reserver" class="wrap booking" aria-labelledby="rdv-title">
+    <div class="booking-text">
+      <h2 id="rdv-title">Réserver en ligne</h2>
+      <p>Les créneaux affichés sont ceux de l’agenda du salon, en temps réel. Confirmation par e-mail, annulation gratuite jusqu’à 24 h avant.</p>
+      <p class="alt">Vous préférez parler à quelqu’un ? <a href="tel:+33500000000">Appelez le 05 00 00 00 00</a></p>
+    </div>
+    <div class="booking-frame" data-booking-url="">
+      <div class="booking-empty">
+        <p class="booking-empty-title">Agenda en cours de branchement</p>
+        <p>Le planning de rendez-vous Google du salon s’affichera ici.</p>
+        <a class="btn btn-accent" href="tel:+33500000000">Réserver par téléphone</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" aria-labelledby="avis-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="avis-title">Ils en parlent</h2>
+        <p>Emplacement des avis Google réels du salon.</p>
+      </div>
+      <ul class="reviews">
+        <li><p>« [Avis Google réel, repris mot pour mot.] »</p><span>[Prénom], [date]</span></li>
+        <li><p>« [Deuxième avis Google réel.] »</p><span>[Prénom], [date]</span></li>
+        <li><p>« [Troisième avis Google réel.] »</p><span>[Prénom], [date]</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="infos" class="wrap infos" aria-labelledby="infos-title">
+    <div>
+      <h2 id="infos-title">Horaires et accès</h2>
+      <table class="hours">
+        <caption class="visually-hidden">Horaires d’ouverture</caption>
+        <tbody>
+          <tr data-day="1" class="closed"><th scope="row">Lundi</th><td>Fermé</td></tr>
+          <tr data-day="2"><th scope="row">Mardi</th><td>9 h à 12 h, 14 h à 19 h</td></tr>
+          <tr data-day="3"><th scope="row">Mercredi</th><td>9 h à 12 h, 14 h à 19 h</td></tr>
+          <tr data-day="4"><th scope="row">Jeudi</th><td>9 h à 12 h, 14 h à 19 h</td></tr>
+          <tr data-day="5"><th scope="row">Vendredi</th><td>9 h à 19 h</td></tr>
+          <tr data-day="6"><th scope="row">Samedi</th><td>8 h 30 à 16 h</td></tr>
+          <tr data-day="0" class="closed"><th scope="row">Dimanche</th><td>Fermé</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="access">
+      <address>Place du village<br>31560 Nailloux</address>
+      <p>Parking gratuit sur la place. Salon de plain-pied, accessible en fauteuil.</p>
+      <div class="actions">
+        <a class="btn btn-accent route" href="https://www.google.com/maps/dir/?api=1&amp;destination=Nailloux%2031560" data-dest="Nailloux 31560">Itinéraire</a>
+        <a class="btn btn-ghost" href="tel:+33500000000">Appeler le salon</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions fréquentes</h2>
+    <div>
+      <details open><summary>Faut-il réserver ?</summary><p>Oui, de préférence. Quelques créneaux sans rendez-vous restent ouverts le samedi matin.</p></details>
+      <details><summary>Combien coûte une couleur ?</summary><p>À partir de 48 € pour des cheveux courts. Le prix exact est donné après le diagnostic.</p></details>
+      <details><summary>Puis-je annuler un rendez-vous ?</summary><p>Gratuitement jusqu’à 24 h avant, depuis l’e-mail de confirmation ou par téléphone.</p></details>
+      <details><summary>Quels paiements acceptez-vous ?</summary><p>Carte bancaire, espèces et cartes cadeaux du salon.</p></details>
+    </div>
+  </section>
+
+  <section class="gift" aria-labelledby="gift-title">
+    <div class="wrap">
+      <h2 id="gift-title">Offrir un moment chez Brin</h2>
+      <p>Carte cadeau du montant de votre choix, à retirer au salon.</p>
+      <a class="btn btn-dark btn-l" href="tel:+33500000000">Commander par téléphone</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-mark">Brin</p>
+    <div class="footer-cols">
+      <div><p class="small">Le salon</p><p>Place du village, 31560 Nailloux</p><a href="tel:+33500000000">05 00 00 00 00</a></div>
+      <div><p class="small">Suivre</p><a href="#">Instagram</a><br><a href="#">Avis Google</a></div>
+    </div>
+    <p class="footer-legal small">Mentions légales. Site de démonstration conçu par Noviz. Photos générées pour la démonstration.</p>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="btn btn-ghost-dark" href="tel:+33500000000">Appeler</a>
+  <a class="btn btn-dark" href="#reserver">Réserver en ligne</a>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
