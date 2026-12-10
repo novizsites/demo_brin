@@ -2,9 +2,6 @@
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-// Lien du planning de rendez-vous Google Agenda du salon (à coller ici)
-const BOOKING_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ2eTk_4OCPwQOTWJhCNhdEe-Ilm4nIUzxjHMRrGxwWgwjUl4RNwSuT6-uAOhHkfc22l5b-6x0bd?gv=true';
-
 // Menu déroulant
 const menu = $('#menu');
 const menuBtn = $('.menu-btn');
@@ -59,13 +56,27 @@ $$('.route').forEach((a) => {
   else { a.target = '_blank'; a.rel = 'noopener'; }
 });
 
-// Planning de rendez-vous Google intégré
-const frame = $('.booking-frame');
-if (BOOKING_URL) {
-  frame.innerHTML = '';
-  const iframe = document.createElement('iframe');
-  iframe.src = BOOKING_URL;
-  iframe.title = 'Réserver un rendez-vous chez Brin';
-  iframe.loading = 'lazy';
-  frame.append(iframe);
-}
+// Agenda de démonstration : aucun rendez-vous n'est envoyé ni enregistré
+const days = $('.demo-days'), slots = $('.demo-slots'), ok = $('.demo-ok'), msg = $('.demo-msg');
+const fmt = (d) => d.toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' });
+const HOURS = ['9:00', '9:45', '10:30', '11:15', '14:00', '14:45', '15:30', '16:15'];
+let pick = {};
+const choose = (box, btn) => { $$('button', box).forEach((b) => b.setAttribute('aria-pressed', String(b === btn))); };
+const openDays = [];
+for (let d = new Date(); openDays.length < 5; ) { d.setDate(d.getDate() + 1); if (d.getDay() >= 2) openDays.push(new Date(d)); }
+openDays.forEach((d, i) => {
+  const b = Object.assign(document.createElement('button'), { type: 'button', textContent: fmt(d) });
+  b.addEventListener('click', () => { choose(days, b); pick = { day: fmt(d) }; ok.disabled = true; msg.textContent = '';
+    slots.replaceChildren(...HOURS.map((h, j) => {
+      const s = Object.assign(document.createElement('button'), { type: 'button', textContent: h, disabled: (i + j) % 3 === 0 });
+      s.addEventListener('click', () => { choose(slots, s); pick.hour = h; ok.disabled = false; });
+      return s;
+    }));
+  });
+  days.append(b);
+});
+ok.addEventListener('click', () => {
+  msg.textContent = `Démo : sur le site d’un vrai salon, le rendez-vous du ${pick.day} à ${pick.hour} arriverait dans son agenda. Ici, rien n’a été réservé.`;
+  ok.disabled = true;
+});
+days.firstChild.click();

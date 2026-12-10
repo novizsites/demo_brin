@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HairSalon","name":"Brin (démonstration)","telephone":"+33500000000","address":{"@type":"PostalAddress","addressLocality":"Nailloux","postalCode":"31560","addressCountry":"FR"},"openingHours":["Tu-Th 09:00-12:00","Tu-Th 14:00-19:00","Fr 09:00-19:00","Sa 08:30-16:00"]}
 </script>
@@ -165,14 +165,17 @@
   <section id="reserver" class="wrap booking" aria-labelledby="rdv-title">
     <div class="booking-text">
       <h2 id="rdv-title">Réserver en ligne</h2>
-      <p>Les créneaux affichés sont ceux de l’agenda du salon, en temps réel. Confirmation par e-mail, annulation gratuite jusqu’à 24 h avant.</p>
+      <p>Sur le site d’un vrai salon, les créneaux sont ceux de son agenda, en temps réel, avec confirmation par e-mail. Ici, c’est une démonstration : aucun rendez-vous n’est enregistré.</p>
       <p class="alt">Vous préférez parler à quelqu’un ? <a href="tel:+33500000000">Appelez le 05 00 00 00 00</a></p>
     </div>
-    <div class="booking-frame" data-booking-url="">
-      <div class="booking-empty">
-        <p class="booking-empty-title">Agenda en cours de branchement</p>
-        <p>Le planning de rendez-vous Google du salon s’affichera ici.</p>
-        <a class="btn btn-accent" href="tel:+33500000000">Réserver par téléphone</a>
+    <div class="booking-frame">
+      <div class="demo-cal">
+        <p class="demo-tag">Démo : rien n’est réservé</p>
+        <p class="booking-empty-title">Choisissez un créneau</p>
+        <div class="demo-days" role="group" aria-label="Jour"></div>
+        <div class="demo-slots" role="group" aria-label="Heure"></div>
+        <button class="btn btn-accent demo-ok" type="button" disabled>Confirmer</button>
+        <p class="demo-msg" role="status" aria-live="polite"></p>
       </div>
     </div>
   </section>
@@ -252,6 +255,6 @@
   <a class="btn btn-dark" href="#reserver">Réserver en ligne</a>
 </div>
 
-<script src="app.js?v=2" defer></script>
+<script src="app.js?v=3" defer></script>
 </body>
 </html>

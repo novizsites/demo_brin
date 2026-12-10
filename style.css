@@ -170,8 +170,16 @@ section { padding-block: var(--sec); }
 .booking-text p { margin-top: 16px; max-width: 40ch; }
 .booking-text .alt { color: var(--c-muted); font-size: 15px; }
 .booking-frame { border-radius: 24px; overflow: hidden; background: var(--c-paper); min-height: 420px; }
-.booking-frame iframe { display: block; width: 100%; height: 640px; border: 0; background: var(--c-paper); }
-.booking-empty { min-height: 420px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 12px; padding: 32px; color: var(--c-paper-muted); }
+.booking-text h2 { overflow-wrap: normal; word-break: normal; hyphens: none; }
+.demo-cal { display: flex; flex-direction: column; gap: 16px; padding: 28px; color: var(--c-paper-ink); }
+.demo-tag { align-self: flex-start; padding: 4px 12px; border-radius: var(--r-pill); background: var(--c-paper-ink); color: var(--c-accent); font-size: 13px; font-weight: 700; }
+.demo-days, .demo-slots { display: flex; flex-wrap: wrap; gap: 8px; }
+.demo-days button, .demo-slots button { min-height: 44px; padding: 0 14px; border: 1px solid var(--c-paper-line); border-radius: var(--r-pill); background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.demo-days button[aria-pressed="true"], .demo-slots button[aria-pressed="true"] { background: var(--c-paper-ink); border-color: var(--c-paper-ink); color: var(--c-paper); }
+.demo-slots button:disabled { opacity: .35; text-decoration: line-through; cursor: not-allowed; }
+.demo-ok { align-self: flex-start; }
+.demo-ok:disabled { opacity: .5; cursor: not-allowed; }
+.demo-msg { color: var(--c-paper-muted); min-height: 1.5em; }
 .booking-empty-title { font-family: var(--f-display); font-size: 28px; line-height: 1.15; color: var(--c-paper-ink); }
 
 .reviews { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
@@ -253,7 +261,7 @@ details p { padding-bottom: 20px; max-width: 60ch; }
   .offer { grid-column: 9 / span 4; align-self: start; }
   .team li:hover img { transform: scale(1.05); }
   .booking { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 48px; align-items: start; }
-  .booking-text { grid-column: span 4; }
+  .booking-text { grid-column: span 5; }
   .booking-frame { grid-column: 6 / span 7; }
   .infos { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 48px; }
   .infos > div:first-child { grid-column: span 6; }
