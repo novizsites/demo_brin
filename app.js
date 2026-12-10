@@ -3,7 +3,7 @@ const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
 // Lien du planning de rendez-vous Google Agenda du salon (à coller ici)
-const BOOKING_URL = '';
+const BOOKING_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ2eTk_4OCPwQOTWJhCNhdEe-Ilm4nIUzxjHMRrGxwWgwjUl4RNwSuT6-uAOhHkfc22l5b-6x0bd';
 
 // Menu déroulant
 const menu = $('#menu');
